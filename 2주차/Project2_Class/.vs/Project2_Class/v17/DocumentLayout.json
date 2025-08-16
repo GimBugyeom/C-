@@ -1,0 +1,122 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Administrator\\Downloads\\C-\\2\uC8FC\uCC28\\Project2_Class\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AE927182-89B4-4ED9-8753-B2E88F7EBCC0}|Project2_Class\\Project2_Class.csproj|c:\\users\\administrator\\downloads\\c-\\2\uC8FC\uCC28\\project2_class\\project2_class\\info.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE927182-89B4-4ED9-8753-B2E88F7EBCC0}|Project2_Class\\Project2_Class.csproj|solutionrelative:project2_class\\info.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE927182-89B4-4ED9-8753-B2E88F7EBCC0}|Project2_Class\\Project2_Class.csproj|c:\\users\\administrator\\downloads\\c-\\2\uC8FC\uCC28\\project2_class\\project2_class\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE927182-89B4-4ED9-8753-B2E88F7EBCC0}|Project2_Class\\Project2_Class.csproj|solutionrelative:project2_class\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE927182-89B4-4ED9-8753-B2E88F7EBCC0}|Project2_Class\\Project2_Class.csproj|c:\\users\\administrator\\downloads\\c-\\2\uC8FC\uCC28\\project2_class\\project2_class\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE927182-89B4-4ED9-8753-B2E88F7EBCC0}|Project2_Class\\Project2_Class.csproj|solutionrelative:project2_class\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE927182-89B4-4ED9-8753-B2E88F7EBCC0}|Project2_Class\\Project2_Class.csproj|c:\\users\\administrator\\downloads\\c-\\2\uC8FC\uCC28\\project2_class\\project2_class\\debt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE927182-89B4-4ED9-8753-B2E88F7EBCC0}|Project2_Class\\Project2_Class.csproj|solutionrelative:project2_class\\debt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE927182-89B4-4ED9-8753-B2E88F7EBCC0}|Project2_Class\\Project2_Class.csproj|c:\\users\\administrator\\downloads\\c-\\2\uC8FC\uCC28\\project2_class\\project2_class\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE927182-89B4-4ED9-8753-B2E88F7EBCC0}|Project2_Class\\Project2_Class.csproj|solutionrelative:project2_class\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE927182-89B4-4ED9-8753-B2E88F7EBCC0}|Project2_Class\\Project2_Class.csproj|c:\\users\\administrator\\downloads\\c-\\2\uC8FC\uCC28\\project2_class\\project2_class\\item.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE927182-89B4-4ED9-8753-B2E88F7EBCC0}|Project2_Class\\Project2_Class.csproj|solutionrelative:project2_class\\item.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Info.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\C-\\2\uC8FC\uCC28\\Project2_Class\\Project2_Class\\Info.cs",
+              "RelativeDocumentMoniker": "Project2_Class\\Info.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Downloads\\C-\\2\uC8FC\uCC28\\Project2_Class\\Project2_Class\\Info.cs",
+              "RelativeToolTip": "Project2_Class\\Info.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAUwDIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T07:29:02.619Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Item.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\C-\\2\uC8FC\uCC28\\Project2_Class\\Project2_Class\\Item.cs",
+              "RelativeDocumentMoniker": "Project2_Class\\Item.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Downloads\\C-\\2\uC8FC\uCC28\\Project2_Class\\Project2_Class\\Item.cs",
+              "RelativeToolTip": "Project2_Class\\Item.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T06:24:32.404Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Player.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\C-\\2\uC8FC\uCC28\\Project2_Class\\Project2_Class\\Player.cs",
+              "RelativeDocumentMoniker": "Project2_Class\\Player.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Downloads\\C-\\2\uC8FC\uCC28\\Project2_Class\\Project2_Class\\Player.cs",
+              "RelativeToolTip": "Project2_Class\\Player.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T06:23:26.229Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Debt.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\C-\\2\uC8FC\uCC28\\Project2_Class\\Project2_Class\\Debt.cs",
+              "RelativeDocumentMoniker": "Project2_Class\\Debt.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Downloads\\C-\\2\uC8FC\uCC28\\Project2_Class\\Project2_Class\\Debt.cs",
+              "RelativeToolTip": "Project2_Class\\Debt.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T06:22:37.86Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\C-\\2\uC8FC\uCC28\\Project2_Class\\Project2_Class\\Customer.cs",
+              "RelativeDocumentMoniker": "Project2_Class\\Customer.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Downloads\\C-\\2\uC8FC\uCC28\\Project2_Class\\Project2_Class\\Customer.cs",
+              "RelativeToolTip": "Project2_Class\\Customer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T06:21:48.822Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\C-\\2\uC8FC\uCC28\\Project2_Class\\Project2_Class\\Program.cs",
+              "RelativeDocumentMoniker": "Project2_Class\\Program.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Downloads\\C-\\2\uC8FC\uCC28\\Project2_Class\\Project2_Class\\Program.cs",
+              "RelativeToolTip": "Project2_Class\\Program.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAQwCIAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T05:18:45.58Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
