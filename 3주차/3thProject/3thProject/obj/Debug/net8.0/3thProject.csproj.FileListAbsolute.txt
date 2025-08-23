@@ -1,0 +1,15 @@
+C:\Users\Administrator\Downloads\C-\3주차\3thProject\3thProject\obj\Debug\net8.0\3thProject.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Administrator\Downloads\C-\3주차\3thProject\3thProject\obj\Debug\net8.0\3thProject.AssemblyInfoInputs.cache
+C:\Users\Administrator\Downloads\C-\3주차\3thProject\3thProject\obj\Debug\net8.0\3thProject.AssemblyInfo.cs
+C:\Users\Administrator\Downloads\C-\3주차\3thProject\3thProject\obj\Debug\net8.0\3thProject.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\Downloads\C-\3주차\3thProject\3thProject\obj\Debug\net8.0\3thProject.sourcelink.json
+C:\Users\Administrator\Downloads\C-\3주차\3thProject\3thProject\bin\Debug\net8.0\3thProject.exe
+C:\Users\Administrator\Downloads\C-\3주차\3thProject\3thProject\bin\Debug\net8.0\3thProject.deps.json
+C:\Users\Administrator\Downloads\C-\3주차\3thProject\3thProject\bin\Debug\net8.0\3thProject.runtimeconfig.json
+C:\Users\Administrator\Downloads\C-\3주차\3thProject\3thProject\bin\Debug\net8.0\3thProject.dll
+C:\Users\Administrator\Downloads\C-\3주차\3thProject\3thProject\bin\Debug\net8.0\3thProject.pdb
+C:\Users\Administrator\Downloads\C-\3주차\3thProject\3thProject\obj\Debug\net8.0\3thProject.dll
+C:\Users\Administrator\Downloads\C-\3주차\3thProject\3thProject\obj\Debug\net8.0\refint\3thProject.dll
+C:\Users\Administrator\Downloads\C-\3주차\3thProject\3thProject\obj\Debug\net8.0\3thProject.pdb
+C:\Users\Administrator\Downloads\C-\3주차\3thProject\3thProject\obj\Debug\net8.0\3thProject.genruntimeconfig.cache
+C:\Users\Administrator\Downloads\C-\3주차\3thProject\3thProject\obj\Debug\net8.0\ref\3thProject.dll
